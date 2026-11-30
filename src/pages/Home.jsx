@@ -7,7 +7,7 @@ import { ExperienceSection } from '../components/sections/ExperienceSection';
 import { Skills } from '../components/sections/Skills';
 import { Education } from '../components/sections/Education';
 import { ProjectsSection } from '../components/sections/ProjectsSection';
-import { PhoneIcon, MailIcon } from 'lucide-react';
+import { PhoneIcon, MailIcon, Gamepad2 } from 'lucide-react';
 
 export const Home = () => {
   const { t } = useTranslation();
@@ -70,6 +70,18 @@ export const Home = () => {
       >
         <PhoneIcon className="w-4 h-4 text-cyan-400 shrink-0" />
         <span>{profileData.contact.phone}</span>
+      </a>
+
+      <span>•</span>
+
+      <a
+        href={profileData.contact.gamedevPortfolio}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-1.5 text-slate-300 hover:text-cyan-400 transition-colors"
+      >
+        <Gamepad2 className="w-4 h-4 text-cyan-400 shrink-0" />
+        <span>jojogames.vercel.app</span>
       </a>
           </p>
           <p className="text-xs text-slate-600">© 2026 Sakugawa Joanna Rocio. All rights reserved.</p>

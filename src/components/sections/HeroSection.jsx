@@ -2,16 +2,19 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { useProfile } from '../../hooks/useProfile';
 import { CVDownloadMenu } from '../CVDownloadMenu';
-import { MapPin, ShieldCheck, Mail, Code2, Sparkles } from 'lucide-react';
+import { MapPin, Plane, Mail, Code2, Sparkles, Gamepad2 } from 'lucide-react';
 
 export const HeroSection = () => {
   const { t } = useTranslation();
   const profileData = useProfile();
 
   return (
-    <section className="relative overflow-hidden min-h-[85vh] flex items-center justify-center pt-12 pb-20 px-6">
-      <div className="absolute top-1/4 -left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <section className="relative z-20 min-h-[85vh] flex items-center justify-center pt-12 pb-20 px-6">
+      {/* Los brillos de fondo se recortan en su propio contenedor para que el menú de CV no quede cortado */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-1/4 -left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl"></div>
+      </div>
 
       <div className="max-w-6xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Lado Izquierdo: Información principal y Avatar */}
@@ -36,7 +39,7 @@ export const HeroSection = () => {
             </div>
 
             <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-400 text-xs font-semibold backdrop-blur-md shadow-lg shadow-cyan-500/5">
-              <ShieldCheck className="w-4 h-4 text-cyan-400" />
+              <Plane className="w-4 h-4 text-cyan-400" />
               <span>{t('hero.visa')}</span>
             </div>
           </div>
@@ -79,6 +82,15 @@ export const HeroSection = () => {
               <span>{t('hero.github')}</span>
             </a>
             <a
+              href={profileData.contact.gamedevPortfolio}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-2.5 bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-cyan-500/50 text-slate-200 font-semibold rounded-lg transition-all flex items-center space-x-2 backdrop-blur-md"
+            >
+              <Gamepad2 className="w-5 h-5 text-cyan-400" />
+              <span>{t('hero.gamedev')}</span>
+            </a>
+            <a
               href="#contact"
               className="px-5 py-2.5 bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-slate-300 font-semibold rounded-lg transition-all flex items-center space-x-2"
             >
@@ -112,8 +124,9 @@ export const HeroSection = () => {
                 <p>experience: <span className="text-emerald-400">'6+ Years'</span>,</p>
                 <p>core: [<span className="text-amber-300">'React'</span>, <span className="text-amber-300">'Angular'</span>, <span className="text-amber-300">'TypeScript'</span>],</p>
                 <p>backend: [<span className="text-amber-300">'Java'</span>, <span className="text-amber-300">'.NET'</span>],</p>
-                <p>location: <span className="text-emerald-400">'Saitama, Japan'</span>,</p>
-                <p>workRights: <span className="text-cyan-400">true</span></p>
+                <p>gamedev: [<span className="text-amber-300">'Unity'</span>, <span className="text-amber-300">'C#'</span>, <span className="text-amber-300">'Godot'</span>],</p>
+                <p>location: <span className="text-emerald-400">'Buenos Aires, Argentina'</span>,</p>
+                <p>openToRelocate: <span className="text-emerald-400">'Japan'</span></p>
               </div>
               <div>&#125;;</div>
             </div>
