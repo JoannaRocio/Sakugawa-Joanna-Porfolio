@@ -10,18 +10,20 @@
   },
   "hero": {
     "role": "Especialista Frontend",
-    "summary": "Frontend Specialist con más de 6 años de experiencia en construir arquitecturas UI escalables, sistemas de diseño reutilizables e integrar APIs REST con React, Angular y TypeScript. Actualmente radicada en Saitama, Japón, con pleno permiso de trabajo. Entusiasmada por contribuir en equipos tecnológicos innovadores tanto a nivel local como global.",
-    "location": "Saitama, Japón",
+    "summary": "Frontend Specialist con más de 6 años de experiencia en construir arquitecturas UI escalables, sistemas de diseño reutilizables e integrar APIs REST con React, Angular y TypeScript. Vivo en Buenos Aires, Argentina, y estoy abierta a relocalizarme a Japón. Además estudio la Licenciatura en Desarrollo y Producción de Videojuegos y hago mis propios juegos con Unity y Godot.",
+    "location": "Buenos Aires, Argentina",
     "available": "Disponible para nuevas oportunidades",
-    "visa": "Tramitando: Visa Residente de Largo Plazo / Sin restricciones laborales",
+    "visa": "Abierta a relocalizarme a Japón",
     "downloadCV": "Descargar CV",
     "contactMe": "Contactar",
-    "github": "Perfil de GitHub"
+    "github": "Perfil de GitHub",
+    "gamedev": "Portfolio de videojuegos"
   },
   "about": {
     "title": "Sobre mí",
-    "summary": "En diciembre me mudo a Saitama, Japón, y mi visa Long-Term Resident (Teijūsha) está en trámite. Estoy muy entusiasmada con este próximo paso y lista para aportar el 100% de mi energía a un gran equipo. Ahora busco un lugar donde pueda involucrarme, trabajar duro, enfrentar desafíos interesantes y seguir creciendo junto a la empresa.",
-    "relocation": "Me adapto a las necesidades de la empresa, comprometida con el trabajo duro y enfocada en el crecimiento constante."
+    "summary": "Vivo en Buenos Aires, Argentina, y estoy abierta a mudarme a Japón. Desde agosto de 2026 estudio la Licenciatura en Desarrollo y Producción de Videojuegos en la Universidad de la Ciudad de Buenos Aires, y en paralelo hago mis propios juegos con Unity, C# y Godot. Estoy lista para aportar el 100% de mi energía a un gran equipo. Busco un lugar donde pueda involucrarme, trabajar duro, enfrentar desafíos interesantes y seguir creciendo junto a la empresa.",
+    "relocation": "Me adapto a las necesidades de la empresa, comprometida con el trabajo duro y enfocada en el crecimiento constante.",
+    "games": "Mis juegos, con su código, arte y música, están en mi portfolio de videojuegos:"
   },
   "sections": {
     "experience": "Experiencia Laboral",

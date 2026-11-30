@@ -2,15 +2,17 @@ export const profileData = {
   name: "Sakugawa Joanna Rocio",
   shortName: "Joanna Sakugawa",
   role: "フロントエンドエンジニア",
-  location: "埼玉県久喜市南栗橋、日本",
+  location: "アルゼンチン・ブエノスアイレス市フローレス",
   contact: {
     email: "jrsakugawa@gmail.com",
-    phone: "+81 70-9294-0470",
+    phone: "+54 9 11 2451-9314",
     github: "https://github.com/JoannaRocio",
+    gamedevPortfolio: "https://jojogames.vercel.app/",
     linkedin: null
   },
-  visaStatusTitle: "在留資格",
-  visaStatus: "定住者 - 就労制限なし",
+  locationTitle: "所在地",
+  relocationTitle: "移住",
+  relocation: "日本への移住が可能",
   cvFiles: {
     en: "/cv/CV_Joanna_Sakugawa_English.pdf",
     ja: "/cv/CV_Joanna_Sakugawa_Japanese.pdf",
@@ -92,6 +94,12 @@ export const profileData = {
   ],
   education: [
     {
+      institution: "ブエノスアイレス自治市大学",
+      degree: "ビデオゲーム開発・制作学士課程",
+      period: "2026年8月 – 現在",
+      status: "在学中"
+    },
+    {
       institution: "ロマス・デ・サモラ国立大学",
       degree: "コンピュータプログラミング技術者",
       period: "2022年8月 – 2025年8月",
@@ -114,6 +122,7 @@ export const profileData = {
   skills: {
     Frontend: ["React (v18-19)", "Angular (v7-v18)", "Webflow", "TypeScript", "JavaScript", "Next.js", "RxJS", "Redux", "HTML5", "CSS3", "SASS/SCSS", "Material UI", "Bootstrap", "Storybook"],
     Backend: ["Java", "Spring Boot", "C#", ".NET Core", "ASP.NET MVC", "SQL Server", "MySQL", "REST APIs"],
-    Tools: ["Git", "Docker", "Azure DevOps", "Postman", "Figma", "Adobe XD", "Jira", "Scrum", "Kanban", "Jest", "Jasmine"]
+    Tools: ["Git", "Docker", "Azure DevOps", "Postman", "Figma", "Adobe XD", "Jira", "Scrum", "Kanban", "Jest", "Jasmine"],
+    "Game Dev": ["Unity", "C#", "Godot", "Piskel", "Krita", "FL Studio Mobile", "sfxr"]
   }
 };

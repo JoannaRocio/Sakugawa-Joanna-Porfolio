@@ -9,19 +9,21 @@
     "contact": "Contact"
   },
   "hero": {
-    "role": "Fronted Specialist",
-    "summary": "Frontend Specialist with over 6 years of experience building scalable UI architectures, reusable design systems, and integrating REST APIs with React, Angular, and TypeScript. Currently based in Saitama, Japan with full work rights. Eager to contribute to innovative tech teams locally and globally.",
-    "location": "Saitama, Japan",
+    "role": "Frontend Specialist",
+    "summary": "Frontend Specialist with over 6 years of experience building scalable UI architectures, reusable design systems, and integrating REST APIs with React, Angular, and TypeScript. Based in Buenos Aires, Argentina, and open to relocating to Japan. I'm also studying for a Bachelor's Degree in Video Game Development and Production and making my own games with Unity and Godot.",
+    "location": "Buenos Aires, Argentina",
     "available": "Available for new opportunities",
-    "visa": "Long-Term Resident Visa — No Work Restrictions",
+    "visa": "Open to relocating to Japan",
     "downloadCV": "Download CV",
     "contactMe": "Contact Me",
-    "github": "GitHub Profile"
+    "github": "GitHub Profile",
+    "gamedev": "Game Dev Portfolio"
   },
   "about": {
     "title": "About Me",
-    "summary": "I’m moving to Saitama, Japan in December, and my Long-Term Resident Visa (Teijūsha) is currently in process. I’m really excited for this next step and ready to bring 100% of my energy to a great team. My focus right now is finding a place where I can dive in, work hard, tackle exciting challenges, and keep growing alongside the company!",
-    "relocation": "Adaptable to team needs, driven to hard work, and focused on continuous professional growth."
+    "summary": "I live in Buenos Aires, Argentina, and I'm open to relocating to Japan. Since August 2026 I've been studying for a Bachelor's Degree in Video Game Development and Production at the Universidad de la Ciudad de Buenos Aires, and on the side I make my own games with Unity, C#, and Godot. I'm ready to bring 100% of my energy to a great team. My focus right now is finding a place where I can dive in, work hard, tackle exciting challenges, and keep growing alongside the company!",
+    "relocation": "Adaptable to team needs, driven to hard work, and focused on continuous professional growth.",
+    "games": "My games, with their code, art, and music, are on my game dev portfolio:"
   },
   "sections": {
     "experience": "Work Experience",
